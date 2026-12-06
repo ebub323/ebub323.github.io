@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   openGraph: { title, description, url: "https://techboy.dev", siteName: "Techboy.dev", type: "website" },
   twitter: { card: "summary", title, description },
   alternates: { canonical: "https://techboy.dev" },
+  // Keep the site out of search engines. Crawlers must be able to fetch the page
+  // to see this, so robots.txt does not block it.
+  robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false } },
 };
 
 // GitHub Pages can't send HTTP headers, so the policy ships as meta tags.
